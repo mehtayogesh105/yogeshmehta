@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yogesh Mehta — Cinematic Videographer & Video Editor. Crafting visual stories that captivate, inspire, and leave lasting impressions.">
+    <meta name="keywords" content="videographer, video editor, cinematic, commercial, music videos, wedding films, Nepal">
+    <meta name="author" content="Yogesh Mehta">
+    <title>Yogesh Mehta | Cinematic Videographer & Video Editor</title>
+
+    <!-- Google Font: Inter (Single family with weight & size hierarchy) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =====================================================
+         LOADING SCREEN
+         ===================================================== -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-text">Y</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================
+         NAVIGATION
+         ===================================================== -->
+    <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Yogesh Mehta — Home">
+                <span class="logo-icon">Y</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="#home"         class="nav-link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about"        class="nav-link"        role="menuitem">About</a></li>
+                <li role="none"><a href="#showreel"     class="nav-link"        role="menuitem">Showreel</a></li>
+                <li role="none"><a href="#portfolio"    class="nav-link"        role="menuitem">Portfolio</a></li>
+                <li role="none"><a href="#services"     class="nav-link"        role="menuitem">Services</a></li>
+                <li role="none"><a href="#testimonials" class="nav-link"        role="menuitem">Testimonials</a></li>
+                <li role="none"><a href="#contact"      class="nav-link"        role="menuitem">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- =====================================================
+         HERO SECTION (Warm Editorial Studio Layout)
+         ===================================================== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <div class="hero-badge reveal">
+                        <span class="badge-icon"><i class="fas fa-play" aria-hidden="true"></i></span>
+                        <span>2+ Years of Experience</span>
+                    </div>
+
+                    <h1 class="hero-title reveal">Yogesh Mehta</h1>
+
+                    <p class="hero-subtitle reveal">Cinematic Videographer &amp; Video Editor</p>
+                    <p class="hero-tagline reveal">Crafting visual stories that captivate, inspire, and leave lasting impressions.</p>
+
+                    <div class="hero-buttons reveal">
+                        <!-- Primary CTA: WhatsApp -->
+                        <a id="wa-hero-btn"
+                           href="#"
+                           class="btn btn-primary btn-whatsapp"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Connect with Yogesh on WhatsApp">
+                            <i class="fab fa-whatsapp wa-icon" aria-hidden="true"></i>
+                            <span>Connect on WhatsApp</span>
+                        </a>
+                        <!-- Secondary CTA: View Work -->
+                        <a href="#portfolio" class="btn btn-secondary btn-outline">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-social reveal" aria-label="Social media links">
+                        <span class="hero-social-label">Follow:</span>
+                        <!-- TODO: Replace href="#" with actual social media URLs -->
+                        <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="scroll-indicator reveal" aria-hidden="true">
+                        <div class="scroll-line">
+                            <div class="scroll-dot"></div>
+                        </div>
+                        <div class="scroll-text">Scroll Down</div>
+                    </div>
+                </div>
+
+                <div class="hero-media reveal">
+                    <div class="hero-video-frame">
+                        <!-- TODO: Replace src with Yogesh's actual showreel/hero video URL -->
+                        <video class="hero-video" autoplay muted loop playsinline poster="Yogesh2.jpg">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-set-of-plateaus-702-large.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="hero-stat-chip">
+                        <span class="chip-num">10M+</span>
+                        <span class="chip-label">Video Views</span>
+                    </div>
+                    <div class="hero-media-deco" aria-hidden="true"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         ABOUT SECTION
+         ===================================================== -->
+    <section id="about" class="section section-alt about-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Get to Know</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div class="image-wrapper">
+                        <img src="Yogesh.jpg" alt="Yogesh Mehta — Cinematic Videographer & Video Editor" loading="lazy">
+                        <div class="image-decoration" aria-hidden="true"></div>
+                    </div>
+                    <div class="about-stats" aria-label="2+ Years Experience">
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <h3 class="about-title">Transforming Moments into Cinematic Reality</h3>
+                    <p class="about-text">
+                        With over 2 years of dedicated experience in videography and video editing, I specialize in
+                        transforming raw footage into compelling visual narratives. My journey began with a passion for
+                        storytelling through moving images, and today, I help brands and individuals bring their visions to life.
+                    </p>
+                    <p class="about-text">
+                        From commercials and music videos to wedding films and social media content, I approach each project
+                        with meticulous attention to detail. My editing style blends cinematic aesthetics with modern trends,
+                        ensuring every frame tells a story that resonates with your audience.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-video" aria-hidden="true"></i></div>
+                            <div class="feature-info">
+                                <h4>Videography</h4>
+                                <p>Professional camera work &amp; lighting</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+                            <div class="feature-info">
+                                <h4>Cinematic Editing</h4>
+                                <p>Color grading &amp; post-production</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-clapperboard" aria-hidden="true"></i></div>
+                            <div class="feature-info">
+                                <h4>Storytelling</h4>
+                                <p>Compelling narrative creation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         SHOWREEL SECTION
+         ===================================================== -->
+    <section id="showreel" class="section showreel-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Featured Work</span>
+                <h2 class="section-title">Showreel 2024</h2>
+            </div>
+            <div class="showreel-container reveal">
+                <div class="showreel-video">
+                    <!-- TODO: Replace src with Yogesh's actual showreel video URL -->
+                    <video poster="Yogesh2.jpg" controls preload="none">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-people-dancing-at-a-party-4420-large.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-play-btn" role="button" aria-label="Play showreel" tabindex="0">
+                        <i class="fas fa-play" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="showreel-highlights">
+                    <div class="highlight-card reveal">
+                        <div class="highlight-icon"><i class="fas fa-film" aria-hidden="true"></i></div>
+                        <h4>Commercials</h4>
+                        <p>Brand-focused visual content</p>
+                    </div>
+                    <div class="highlight-card reveal">
+                        <div class="highlight-icon"><i class="fas fa-music" aria-hidden="true"></i></div>
+                        <h4>Music Videos</h4>
+                        <p>Creative visual storytelling</p>
+                    </div>
+                    <div class="highlight-card reveal">
+                        <div class="highlight-icon"><i class="fas fa-heart" aria-hidden="true"></i></div>
+                        <h4>Wedding Films</h4>
+                        <p>Capturing precious moments</p>
+                    </div>
+                    <div class="highlight-card reveal">
+                        <div class="highlight-icon"><i class="fas fa-mobile-screen" aria-hidden="true"></i></div>
+                        <h4>Social Content</h4>
+                        <p>Engaging short-form videos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         PORTFOLIO SECTION
+         ===================================================== -->
+    <section id="portfolio" class="section section-alt portfolio-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Portfolio</h2>
+            </div>
+            <div class="portfolio-filters reveal" role="group" aria-label="Filter portfolio by category">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="commercials">Commercials</button>
+                <button class="filter-btn" data-filter="reels">Reels</button>
+                <button class="filter-btn" data-filter="music">Music Videos</button>
+                <button class="filter-btn" data-filter="wedding">Wedding Films</button>
+                <button class="filter-btn" data-filter="youtube">YouTube</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+            </div>
+
+            <div class="portfolio-grid">
+
+                <!-- Project 1 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="commercials">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1561489413-985b06da5bee?w=800" alt="Luxury Brand Campaign — Commercial" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Commercial</span>
+                        <h3 class="project-title">Luxury Brand Campaign</h3>
+                        <p class="project-desc">High-end fashion brand advertisement with cinematic visuals</p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="reels">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800" alt="Travel Reel 2024" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Reels</span>
+                        <h3 class="project-title">Travel Reel 2024</h3>
+                        <p class="project-desc">Dynamic travel compilation with seamless transitions</p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="music">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800" alt="Echoes of Tomorrow — Music Video" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Music Video</span>
+                        <h3 class="project-title">Echoes of Tomorrow</h3>
+                        <p class="project-desc">Indie artist music video with dramatic lighting</p>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="wedding">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Sarah & James — Wedding Film" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Wedding</span>
+                        <h3 class="project-title">Sarah &amp; James</h3>
+                        <p class="project-desc">Romantic wedding film with emotional storytelling</p>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="youtube">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1593784991095-a0050f013aeb?w=800" alt="Tech Review Series — YouTube" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">YouTube</span>
+                        <h3 class="project-title">Tech Review Series</h3>
+                        <p class="project-desc">Professional editing for tech influencer</p>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="social">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800" alt="Brand TikTok Series — Social Media" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Social Media</span>
+                        <h3 class="project-title">Brand TikTok Series</h3>
+                        <p class="project-desc">Viral social media content collection</p>
+                    </div>
+                </article>
+
+                <!-- Project 7 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="commercials">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800" alt="Coffee Brand Ad — Commercial" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Commercial</span>
+                        <h3 class="project-title">Coffee Brand Ad</h3>
+                        <p class="project-desc">Warm, inviting product commercial with lifestyle shots</p>
+                    </div>
+                </article>
+
+                <!-- Project 8 -->
+                <!-- TODO: Replace thumbnail src and add real video link/embed -->
+                <article class="project-card reveal" data-category="wedding">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800" alt="Priyanka & Rahul — Wedding Film" loading="lazy">
+                        <div class="project-overlay" aria-hidden="true">
+                            <div class="project-play"><i class="fas fa-play" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Wedding</span>
+                        <h3 class="project-title">Priyanka &amp; Rahul</h3>
+                        <p class="project-desc">Grand Indian wedding celebration film</p>
+                    </div>
+                </article>
+
+            </div><!-- /.portfolio-grid -->
+        </div>
+    </section>
+
+    <!-- =====================================================
+         SERVICES SECTION
+         ===================================================== -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What I Offer</span>
+                <h2 class="section-title">Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-scissors" aria-hidden="true"></i></div>
+                    <h3 class="service-title">Video Editing</h3>
+                    <p class="service-desc">Professional editing with seamless transitions, effects, and polished final cuts.</p>
+                    <div class="service-number" aria-hidden="true">01</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-video" aria-hidden="true"></i></div>
+                    <h3 class="service-title">Videography</h3>
+                    <p class="service-desc">Capturing stunning footage with professional equipment and creative vision.</p>
+                    <div class="service-number" aria-hidden="true">02</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-palette" aria-hidden="true"></i></div>
+                    <h3 class="service-title">Color Grading</h3>
+                    <p class="service-desc">Cinematic color correction and grading to set the perfect mood and tone.</p>
+                    <div class="service-number" aria-hidden="true">03</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
+                    <h3 class="service-title">Motion Graphics</h3>
+                    <p class="service-desc">Eye-catching animations, titles, and visual effects that elevate your content.</p>
+                    <div class="service-number" aria-hidden="true">04</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fab fa-tiktok" aria-hidden="true"></i></div>
+                    <h3 class="service-title">Reel Editing</h3>
+                    <p class="service-desc">Trend-aware short-form content optimized for Instagram and TikTok.</p>
+                    <div class="service-number" aria-hidden="true">05</div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-bullhorn" aria-hidden="true"></i></div>
+                    <h3 class="service-title">Commercial Shoots</h3>
+                    <p class="service-desc">End-to-end production for ads, promos, and branded content.</p>
+                    <div class="service-number" aria-hidden="true">06</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         STATS SECTION
+         ===================================================== -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fas fa-calendar-alt" aria-hidden="true"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-suffix">+</span>
+                    </div>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fas fa-folder-open" aria-hidden="true"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-suffix">+</span>
+                    </div>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fas fa-smile" aria-hidden="true"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="40">0</span>
+                        <span class="stat-suffix">+</span>
+                    </div>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fas fa-eye" aria-hidden="true"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="10">0</span>
+                        <span class="stat-suffix">M+</span>
+                    </div>
+                    <span class="stat-label">Video Views</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         TOOLS / SOFTWARE SECTION
+         ===================================================== -->
+    <section class="section section-alt tools-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">My Arsenal</span>
+                <h2 class="section-title">Software &amp; Tools</h2>
+            </div>
+            <div class="tools-grid reveal">
+                <div class="tool-card">
+                    <div class="tool-icon adobe-pr" aria-hidden="true"></div>
+                    <h4>Adobe Premiere Pro</h4>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon adobe-ae" aria-hidden="true"></div>
+                    <h4>After Effects</h4>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon davinci" aria-hidden="true"></div>
+                    <h4>DaVinci Resolve</h4>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon photoshop" aria-hidden="true"></div>
+                    <h4>Photoshop</h4>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon audition" aria-hidden="true"></div>
+                    <h4>Audition</h4>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon lightroom" aria-hidden="true"></div>
+                    <h4>Lightroom</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         TESTIMONIALS SECTION
+         ===================================================== -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Client Love</span>
+                <h2 class="section-title">Testimonials</h2>
+            </div>
+            <!-- TODO: Replace with real client testimonials, names, and photos -->
+            <div class="testimonial-slider reveal" role="region" aria-label="Client testimonials">
+                <div class="testimonial-track">
+
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote" aria-hidden="true">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                Yogesh transformed our raw footage into a cinematic masterpiece. His attention to detail
+                                and creative vision exceeded all our expectations. Highly recommend for any video project!
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150" alt="Rahul Sharma" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Rahul Sharma</h4>
+                                    <span>Brand Manager, Tech Startup</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote" aria-hidden="true">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                The wedding film Yogesh created for us was absolutely beautiful. He captured every special
+                                moment and edited it with such emotion. We'll treasure these memories forever.
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150" alt="Priya Patel" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Priya Patel</h4>
+                                    <span>Bride</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote" aria-hidden="true">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                Working with Yogesh on my music video was incredible. He understood my artistic vision
+                                perfectly and delivered a final product that went viral. True professional!
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150" alt="Aryan Music" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Aryan Music</h4>
+                                    <span>Independent Artist</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /.testimonial-track -->
+
+                <div class="testimonial-nav">
+                    <button class="testimonial-prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                    </button>
+                    <div class="testimonial-dots" role="tablist" aria-label="Testimonial navigation">
+                        <span class="dot active" role="tab" tabindex="0" aria-label="Testimonial 1"></span>
+                        <span class="dot"        role="tab" tabindex="0" aria-label="Testimonial 2"></span>
+                        <span class="dot"        role="tab" tabindex="0" aria-label="Testimonial 3"></span>
+                    </div>
+                    <button class="testimonial-next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         INSTAGRAM FEED SECTION
+         ===================================================== -->
+    <section class="section section-alt social-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Follow Along</span>
+                <h2 class="section-title">Instagram Feed</h2>
+            </div>
+            <!-- TODO: Replace with real Instagram post images and link -->
+            <div class="social-grid reveal">
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?w=400" alt="Instagram Post 1 — Yogesh Mehta" loading="lazy">
+                    <div class="social-overlay" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1611162616475-46b601cb4175?w=400" alt="Instagram Post 2 — Yogesh Mehta" loading="lazy">
+                    <div class="social-overlay" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1611162616311-30d23c0d41e8?w=400" alt="Instagram Post 3 — Yogesh Mehta" loading="lazy">
+                    <div class="social-overlay" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1611162617111-7fbfad2c13ce?w=400" alt="Instagram Post 4 — Yogesh Mehta" loading="lazy">
+                    <div class="social-overlay" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1611162617260-4b7a38d11a93?w=400" alt="Instagram Post 5 — Yogesh Mehta" loading="lazy">
+                    <div class="social-overlay" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="social-item">
+                    <img src="https://images.unsplash.com/photo-1611162617854-8e5f0fd76d29?w=400" alt="Instagram Post 6 — Yogesh Mehta" loading="lazy">
+                    <div class="social-overlay" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+                </div>
+            </div>
+            <div class="social-cta reveal">
+                <!-- TODO: Replace href="#" with real Instagram profile URL -->
+                <a href="#" class="btn btn-social" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                    <span>Follow on Instagram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         WHATSAPP CTA SECTION  (Let's Work Together)
+         ===================================================== -->
+    <section class="wa-cta-section">
+        <div class="container">
+            <div class="wa-cta-inner reveal">
+                <div class="wa-cta-icon" aria-hidden="true">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h2 class="wa-cta-title">Let's Work Together</h2>
+                <p class="wa-cta-sub">
+                    Have a project in mind? Whether it's a commercial, wedding film, music video,
+                    or social media content — let's make something great. Reach out directly on WhatsApp.
+                </p>
+                <div class="wa-cta-actions">
+                    <a id="wa-cta-btn"
+                       href="#"
+                       class="btn btn-surface-dark btn-whatsapp"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Message Yogesh Mehta on WhatsApp">
+                        <i class="fab fa-whatsapp wa-icon" aria-hidden="true"></i>
+                        <span>Connect on WhatsApp</span>
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">
+                        <span>Send a Message</span>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         CONTACT SECTION
+         ===================================================== -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Let's Create Together</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h3 class="contact-heading">Ready to Start Your Project?</h3>
+                    <p class="contact-text">
+                        Whether you need a commercial, music video, wedding film, or social media content,
+                        I'm here to bring your vision to life. Let's discuss your project.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                            <div class="contact-data">
+                                <span class="contact-label">Email</span>
+                                <!-- TODO: Replace with real email address -->
+                                <a href="mailto:yogesh@example.com">yogesh@example.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+                            <div class="contact-data">
+                                <span class="contact-label">WhatsApp</span>
+                                <a id="wa-contact-link" href="#" target="_blank" rel="noopener noreferrer">
+                                    +977 9825368438
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-instagram" aria-hidden="true"></i></div>
+                            <div class="contact-data">
+                                <span class="contact-label">Instagram</span>
+                                <!-- TODO: Replace with real Instagram URL & handle -->
+                                <a href="#" target="_blank" rel="noopener noreferrer">@yogesh.videographer</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+                            <div class="contact-data">
+                                <span class="contact-label">Location</span>
+                                <span>Nepal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper reveal">
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="Rahul Sharma" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="rahul@example.com" required autocomplete="email">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Service Needed</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a service</option>
+                                <option value="commercial">Commercial Project</option>
+                                <option value="music-video">Music Video</option>
+                                <option value="wedding">Wedding Film</option>
+                                <option value="social">Social Media Content</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo" aria-label="Yogesh Mehta — Back to top">
+                        <span class="logo-icon">Y</span>
+                    </a>
+                    <p class="footer-tagline">Creating cinematic visual stories that captivate and inspire.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <!-- TODO: Replace href="#" with real social media URLs -->
+                        <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="YouTube"   target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"   aria-hidden="true"></i></a>
+                        <a href="#" aria-label="LinkedIn"  target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter/X" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"  aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Yogesh Mehta. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================
+         BACK TO TOP BUTTON
+         ===================================================== -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- =====================================================
+         FLOATING WHATSAPP BUTTON
+         ===================================================== -->
+    <a id="wa-float-btn"
+       href="#"
+       class="wa-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat with Yogesh Mehta on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span class="wa-float-tooltip">Chat on WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://yogeshmehta.com.np/assets/img/og-1200.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Yogesh Mehta, video editor and videographer, on the hills outside Kathmandu">
+  <meta property="og:image:alt" content="Yogesh Mehta, video editor and videographer">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Yogesh Mehta — Video Editor &amp; Videographer, Biratnagar">
@@ -72,6 +72,48 @@
     "sameAs": ["https://www.instagram.com/yogeshmehta_"]
   }
   </script>
+  <style>
+    /* Reels / vertical embeds */
+    .reels-block { margin-top: clamp(44px, 5vw, 72px); max-width: 830px; margin-inline: auto; }
+    .reels-title {
+      font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-bottom: 6px;
+    }
+    .reels-note {
+      font-size: 0.875rem;
+      color: var(--text);
+      margin-bottom: clamp(20px, 2.5vw, 28px);
+    }
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(20px, 3vw, 36px);
+      align-items: start;
+    }
+    .reels-grid .reel {
+      max-width: 380px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .reels-grid .instagram-media {
+      margin: 0 !important;
+      min-width: 0 !important;
+      width: 100% !important;
+      max-width: 380px !important;
+    }
+    .reel-note {
+      margin-top: 16px;
+      font-size: 0.875rem;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    @media (max-width: 640px) {
+      .reels-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body id="top">
 
@@ -158,10 +200,6 @@
             <li>
               <span class="fact-num">2+</span>
               <span class="fact-label">years filming</span>
-            </li>
-            <li>
-              <span class="fact-num">330K</span>
-              <span class="fact-label">channel subscribers</span>
             </li>
           </ul>
         </div>
@@ -356,6 +394,25 @@
           The rest of the channel:
           <a href="https://www.youtube.com/@projectkura" target="_blank" rel="noopener">youtube.com/@projectkura</a>
         </p>
+
+        <div class="reels-block">
+          <h3 class="reels-title">Reels and vertical cuts</h3>
+          <p class="reels-note">Both shot and edited by me.</p>
+          <div class="reels-grid">
+            <div class="reel">
+              <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DX81mHiN8O7/" data-instgrm-version="14">
+                <a href="https://www.instagram.com/reel/DX81mHiN8O7/" target="_blank" rel="noopener">Watch this reel on Instagram</a>
+              </blockquote>
+              <p class="reel-note">A ledge left outside for bees — honey and pollination came free.</p>
+            </div>
+            <div class="reel">
+              <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DZH70WrtMG7/" data-instgrm-version="14">
+                <a href="https://www.instagram.com/reel/DZH70WrtMG7/" target="_blank" rel="noopener">Watch this reel on Instagram</a>
+              </blockquote>
+              <p class="reel-note">World Cup streaming promo — DGO &amp; Himalaya Sports.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -374,10 +431,10 @@
                  srcset="assets/img/about-480.jpg 480w, assets/img/about-720.jpg 720w"
                  sizes="(min-width: 900px) 34vw, 88vw"
                  width="480" height="800"
-                 alt="Yogesh Mehta in a cap, looking out over the hills outside Kathmandu"
+                 alt="Yogesh Mehta in a cap, looking out"
                  loading="lazy" decoding="async">
           </picture>
-          <figcaption>Kathmandu, 2026</figcaption>
+          <figcaption>Biratnagar, 2026</figcaption>
         </figure>
 
         <div class="about-copy">
@@ -562,5 +619,6 @@
   </a>
 
   <script src="script.js" defer></script>
+  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>

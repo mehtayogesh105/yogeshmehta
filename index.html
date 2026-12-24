@@ -73,45 +73,17 @@
   }
   </script>
   <style>
-    /* Reels / vertical embeds */
-    .reels-block { margin-top: clamp(44px, 5vw, 72px); max-width: 830px; margin-inline: auto; }
+    /* Reels / vertical cards */
+    .reels-block { margin-top: clamp(44px, 5vw, 72px); max-width: 720px; margin-inline: auto; }
     .reels-title {
       font-size: clamp(1.05rem, 1.5vw, 1.25rem);
       font-weight: 600;
       letter-spacing: -0.01em;
-      margin-bottom: 6px;
-    }
-    .reels-note {
-      font-size: 0.875rem;
-      color: var(--text);
       margin-bottom: clamp(20px, 2.5vw, 28px);
     }
-    .reels-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: clamp(20px, 3vw, 36px);
-      align-items: start;
-    }
-    .reels-grid .reel {
-      max-width: 380px;
-      margin-inline: auto;
-      display: flex;
-      flex-direction: column;
-    }
-    .reels-grid .instagram-media {
-      margin: 0 !important;
-      min-width: 0 !important;
-      width: 100% !important;
-      max-width: 380px !important;
-    }
-    .reel-note {
-      margin-top: 16px;
-      font-size: 0.875rem;
-      line-height: 1.55;
-      color: var(--text);
-    }
+    .reel-frame { aspect-ratio: 9 / 16; }
     @media (max-width: 640px) {
-      .reels-grid { grid-template-columns: 1fr; }
+      .reels-block { max-width: 420px; }
     }
   </style>
 </head>
@@ -397,20 +369,47 @@
 
         <div class="reels-block">
           <h3 class="reels-title">Reels and vertical cuts</h3>
-          <p class="reels-note">Both shot and edited by me.</p>
-          <div class="reels-grid">
-            <div class="reel">
-              <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DX81mHiN8O7/" data-instgrm-version="14">
-                <a href="https://www.instagram.com/reel/DX81mHiN8O7/" target="_blank" rel="noopener">Watch this reel on Instagram</a>
-              </blockquote>
-              <p class="reel-note">A ledge left outside for bees — honey and pollination came free.</p>
-            </div>
-            <div class="reel">
-              <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DZH70WrtMG7/" data-instgrm-version="14">
-                <a href="https://www.instagram.com/reel/DZH70WrtMG7/" target="_blank" rel="noopener">Watch this reel on Instagram</a>
-              </blockquote>
-              <p class="reel-note">World Cup streaming promo — DGO &amp; Himalaya Sports.</p>
-            </div>
+          <div class="work-grid">
+
+            <article class="work-card">
+              <a class="work-frame reel-frame" href="https://www.instagram.com/reel/DX81mHiN8O7/" target="_blank" rel="noopener" aria-label="Watch on Instagram: Traditional Houses were Smart Houses?">
+                <img class="work-poster"
+                     src="reel-traditional-houses.jpg"
+                     width="640" height="1136" loading="lazy" decoding="async"
+                     alt="Yogesh Mehta on camera in a green tee with the words Kati Smart, standing in front of a painting">
+              </a>
+              <div class="work-body">
+                <p class="work-tag">Reel &middot; Project Kura</p>
+                <h4 class="work-title">Traditional Houses were Smart Houses?</h4>
+                <p class="work-stats">A ledge left outside for bees &mdash; honey and pollination came free.</p>
+                <a class="work-link" href="https://www.instagram.com/reel/DX81mHiN8O7/" target="_blank" rel="noopener">
+                  Watch on Instagram
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <a class="work-frame reel-frame" href="https://www.instagram.com/reel/DZH70WrtMG7/" target="_blank" rel="noopener" aria-label="Watch on Instagram: FIFA World Cup aayo, Herne haina Live?">
+                <img class="work-poster"
+                     src="reel-world-cup.jpg"
+                     width="639" height="1136" loading="lazy" decoding="async"
+                     alt="Yogesh Mehta on camera in front of a red wall, with the words FIFA World Cup on screen">
+                <span class="work-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>
+                </span>
+              </a>
+              <div class="work-body">
+                <p class="work-tag">Reel &middot; DGO &amp; Himalaya Sports</p>
+                <h4 class="work-title">FIFA World Cup aayo, Herne haina Live?</h4>
+                <p class="work-stats">Streaming promo for DGO and Himalaya Sports.</p>
+                <a class="work-link" href="https://www.instagram.com/reel/DZH70WrtMG7/" target="_blank" rel="noopener">
+                  Watch on Instagram
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+                </a>
+              </div>
+            </article>
+
           </div>
         </div>
       </div>
@@ -619,6 +618,5 @@
   </a>
 
   <script src="script.js" defer></script>
-  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
